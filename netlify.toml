@@ -1,0 +1,25 @@
+# Old Google Sites paths redirect to the new pages
+[[redirects]]
+  from = "/home"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/about-us"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/about-us/*"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/support"
+  to = "/know-your-risk.html#help"
+  status = 301
+[[redirects]]
+  from = "/contact-us"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/blog"
+  to = "/"
+  status = 301
